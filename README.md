@@ -25,9 +25,6 @@ CI/CD workflow for building, testing, scanning, and deploying a containerized ap
 ### Linux Server Hardening Lab
 Secure Linux server setup with SSH hardening, firewall rules, fail2ban, monitoring, and backup scripts.
 
-### AI DevOps PR Review Agent
-AI-assisted workflow that reviews infrastructure pull requests and flags risky changes before deployment.
-
 ## Skills
 
 AWS | Terraform | Linux | GitHub Actions | Docker | Bash | Python | CI/CD | IAM | VPC | EKS | DNS | Security
